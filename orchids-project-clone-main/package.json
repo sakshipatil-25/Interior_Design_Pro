@@ -9,7 +9,7 @@
         "start": "next start",
         "lint": "next lint",
         "db:push": "drizzle-kit push",
-        "db:seed": "bun src/db/seeds/products.ts && bun src/db/seeds/designs.ts"
+        "db:seed": "tsx src/db/seeds/products.ts && tsx src/db/seeds/designs.ts"
     },
     "dependencies": {
         "@babel/parser": "^7.28.4",
